@@ -1,0 +1,6 @@
+{
+  "name": "Khmer Voice Studio",
+  "description": "Local Khmer & bilingual voiceover studio with number normalization and MP3/WAV voice cloning.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
